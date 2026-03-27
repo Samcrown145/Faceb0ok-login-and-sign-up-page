@@ -1,0 +1,326 @@
+ /* Facebook Login page */
+body {
+    margin: 0;
+    padding: 40px;
+    text-align: center;
+
+    
+}
+ 
+img {
+    width: 60px;
+    margin: 5px;
+}
+
+.Container {
+    box-sizing: border-box;
+    height: 300px;
+    width: 460px;
+    margin: auto;
+    box-shadow: 0px  0px 5px rgb(209, 209, 209)
+    
+}
+
+.header {
+    font-size: 12px;
+    margin-right: 63%;
+}
+
+input {
+    width: 400px;
+    height: 27px;
+    border-radius: 10px;
+    border: 1px solid grey
+    
+    
+}
+button {
+    width: 400px;
+    height: 27px;
+    border-radius: 9px;
+    color: white;
+    background-color: blue;
+    border: 1px solid blue;
+
+}
+
+.Btn2 {
+    width: 400px;
+    height: 27px;
+    color: white;
+    background-color: white;
+    color: blue;
+    border-radius: 20px;
+    border: 1px solid blue;
+    
+
+}
+
+.Btn2 a {
+    text-decoration: none;
+}
+
+.sammyo {
+    padding: -10px;
+}
+
+
+
+/* body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}  */
+
+
+
+ 
+
+.box {
+     box-sizing: border-box;
+    height: 1030px;
+    width: 570px;
+    margin: auto;
+    padding: 0;
+    box-shadow: 0px  0px 5px white
+
+}
+
+.arrow {
+   margin-left: -510px; 
+   text-decoration: none;
+}
+
+.Photo {
+     margin-left: -450px;
+}
+
+.namedesign {
+    font-size: 24px;
+    margin-left: -245px;
+    /* font-family: Arial, Helvetica, sans-serif; */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: -6px;
+    font-weight: 600;
+}
+
+.Firstname {
+    margin-left: 29px;
+    margin-top: -9px;
+}
+
+.continue {
+   margin-top: -14px;
+  margin-right: 337px;
+   
+}
+
+.signify {
+    margin-right: 463px;
+    font-weight: 10px;
+    font-size: 16.5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+  
+ .First {
+/* display: inline-flex; */
+width: 243px;
+height: 46px;
+margin-top: 10px;
+/* position: relative; */
+margin-left: 30px;
+
+ 
+
+}
+
+ .Second {
+    /* display: inline-flex; */
+    width: 243px;
+    height: 46px;
+    margin-top: 9.5px;
+
+ }
+
+ .container {
+    display: flex;
+    gap: 11.5px;
+   
+ }
+
+ .nameone {
+     margin-right: 410px;
+    font-weight: 10px;
+    font-size: 16.5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+ }
+
+  .sam {
+    width: 160px;
+    height: 46px;
+    border-radius: 10px;
+
+  }
+
+  .sam1 {
+    width: 160px;
+    height: 46px;
+    border-radius: 10px;
+  }
+
+  .sam2 {
+    width: 160px;
+    height: 46px;
+    border-radius: 10px;
+  }
+
+  .opt {
+    display: flex;
+    gap: 14.5px;
+    margin-left: 20px;
+    padding: 10px;
+  }
+  .gen {
+      margin-right: 450px;
+    font-weight: 10px;
+    font-size: 16.5px;
+  }
+
+  .table {
+      border-radius: 20px;
+      padding: 10px;
+  }
+
+  .table select {
+    width: 510px;
+    height: 50px;
+    border-radius: 10px;
+    margin-right: 1px;
+  }
+
+  .mobile {
+    margin-right: 260px;
+    font-size: 16.5px;
+  }
+
+   .con input {
+    height: 46px;
+    width: 505px;
+    margin-top: 10px    
+   }
+
+   .pass{
+    margin-right: 438px;
+   }
+   .passes{
+    height: 46px;
+    width: 505px;
+    margin-top: 10px;
+   }
+
+   .noty {
+    margin-top: -27px ;
+    margin-left: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    
+   }
+
+    .noty a {
+        color: #5252c3;
+        text-decoration: none;
+    
+        font-size: 16px;
+    }
+
+   .info {
+    margin-right: 430px;
+    margin-bottom: -20px;
+    margin-top: -14px;
+    
+   
+   }
+
+   .info a {
+    text-decoration: none;
+    color: #5252c3;
+     
+    
+   }
+
+   .People  {
+    margin-right: -23px;
+    font-size: 16px;
+   }
+
+  .People {
+    margin-right: -2px;
+  }
+   .People a {
+    margin-right: 334px;
+    text-decoration: none;
+    font-size: 16px;
+    color: blue;
+
+   }
+   
+   .tap  :hover{
+    margin-left: -23px;
+    margin-bottom: -220px;
+    
+    
+   }
+
+
+   .tap a {
+    margin-right: 214px;
+    text-decoration: none;
+    color: blue;
+     
+   }
+   
+   .head {
+    margin-top: -40px;
+   }
+   .th {
+    margin: 10px;
+   }
+
+   .lastlink {
+    text-align: left;
+   margin-left: 30px;
+   font-size: 15px;
+   margin-top: -5px;
+   
+   }
+
+   .Submit button {
+    width: 512px;
+    height: 43px;
+    border-radius: 25px;
+   /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+   font-family: Arial, Helvetica, sans-serif;
+   background-color: blue;
+   }
+
+   .have button {
+    width: 512px;
+    height: 43px;
+    border-radius: 25px;
+    /* margin-top: -4px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    color:black ;
+    font-weight: 540;
+    border: 1px solid rgb(215, 211, 211) ;
+    
+   }
+    
+   .have :hover {
+    background-color: rgb(212, 212, 212)
+   }
+
+ 
